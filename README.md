@@ -33,8 +33,6 @@ Junior backend developer (Java / Kotlin, Spring Boot) from Almaty, Kazakhstan.
 
 Kazakh and Russian (native), English (B2).
 
-### Contact
+### Links
 
-<!-- TODO: add contacts you want to show publicly (LinkedIn, Telegram, email). -->
-- LinkedIn: TODO
-- Telegram: TODO
+- GitHub: [github.com/klnumo](https://github.com/klnumo)
