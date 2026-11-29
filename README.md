@@ -25,7 +25,7 @@ Junior backend developer (Java / Kotlin, Spring Boot) from Almaty, Kazakhstan.
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [flowspace](https://github.com/klnumo/flowspace) | Diploma project: BPMN process platform with Keycloak auth, tenant isolation and an AI draft pipeline (team of two, I did the backend and deployment) | Java 21, Spring Boot 3, Flowable, PostgreSQL, Keycloak, React, Docker, Jenkins, Helm |
-| [intelliheart](https://github.com/klnumo/intelliheart) | Team project: patient mobile app with appointments, medical record, PDF analyses and a voice assistant | Kotlin, Jetpack Compose, Spring Boot, PostgreSQL, FastAPI |
+| [intelliheart](https://github.com/klnumo/intelliheart) | Patient mobile app with appointments, medical record, PDF analyses and a voice assistant | Kotlin, Jetpack Compose, Spring Boot, PostgreSQL, FastAPI |
 | [gacha-simulator](https://github.com/klnumo/gacha-simulator) | Loot-box simulator: REST API, pity system, mini-games, Azure deployment templates | Scala, Akka HTTP, Slick, PostgreSQL, Docker, Bicep |
 | [service-monitoring](https://github.com/klnumo/service-monitoring) | Monitoring and alerting stack with Telegram alerts | Prometheus, Alertmanager, Grafana, Flask, Docker Compose |
 
